@@ -1,25 +1,84 @@
-<h1 align="center">Hi 👋, I'm Sevinj Musaeva</h1>
-<h3 align="center">A passionate full-stack developer</h3>
-<img align="right" alt="Coding" width="400"  src="https://user-images.githubusercontent.com/113302094/211284885-f4291eef-88a6-48cb-a06e-28c3481a75b0.gif">
+# 🎀 Hi, I'm Sevinj Musaeva!
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sevinjily&label=Profile%20views&color=0e75b6&style=flat" alt="sevinjily" /> </p>
+<div align="center">
 
-- 🌱 I’m currently learning *Asp.NetCore*
+### ✨ Backend Developer | C# & .NET
 
-- 📫 How to reach me *sevinjcs@gmail.com*
+*Building clean, scalable and meaningful applications.*
 
-- ⚡ Fun fact *I am funny*
+[![Profile Views](https://komarev.com/ghpvc/?username=sevinjily&label=Profile%20Views&color=F4A7C3&style=flat)](https://github.com/sevinjily)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/sevinc-musaeva-49b1a2253" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sevinc-musaeva-49b1a2253" height="30" width="40" /></a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-F4A7C3?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sevinc-musaeva-49b1a2253)
+[![Email](https://img.shields.io/badge/Email-C8A2E8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sevinjcs@gmail.com)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a><a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>  <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.rabbitmq.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a></p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sevinjily&show_icons=true&locale=en&layout=compact" alt="sevinjily" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sevinjily&show_icons=true&locale=en" alt="sevinjily" /></p>
+<img align="right" width="300" src="https://user-images.githubusercontent.com/113302094/211284885-f4291eef-88a6-48cb-a06e-28c3481a75b0.gif" />
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sevinjily&" alt="sevinjily" /></p>
+### 🌷 About Me
+
+- 💻 I'm a **.NET Backend Developer**.
+- 🌱 Constantly improving my backend development skills.
+- ⚙️ Interested in Clean Architecture and scalable systems.
+- 🧩 I enjoy solving problems and learning new technologies.
+- 💌 Reach me at: **sevinjcs@gmail.com**
+
+<br clear="right"/>
+
+---
+
+### 💗 Tech Stack
+
+**Backend & Database**
+
+![C#](https://img.shields.io/badge/C%23-F4A7C3?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-C8A2E8?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-F4A7C3?style=flat-square&logo=dotnet&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/EF_Core-C8A2E8?style=flat-square&logo=nuget&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-F4A7C3?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-C8A2E8?style=flat-square&logo=redis&logoColor=white)
+
+**Architecture & Tools**
+
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-F4A7C3?style=flat-square)
+![CQRS](https://img.shields.io/badge/CQRS-C8A2E8?style=flat-square)
+![MediatR](https://img.shields.io/badge/MediatR-F4A7C3?style=flat-square)
+![Git](https://img.shields.io/badge/Git-C8A2E8?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-F4A7C3?style=flat-square&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-C8A2E8?style=flat-square&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-F4A7C3?style=flat-square&logo=swagger&logoColor=white)
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-F4A7C3?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-C8A2E8?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F4A7C3?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-C8A2E8?style=flat-square&logo=react&logoColor=white)
+
+---
+
+### 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sevinjily&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F4A7C3&icon_color=C8A2E8&text_color=F5F5F5&ring_color=F4A7C3" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sevinjily&layout=compact&hide_border=true&bg_color=0D1117&title_color=F4A7C3&text_color=F5F5F5" />
+
+<br/>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=sevinjily&hide_border=true&background=0D1117&ring=F4A7C3&fire=C8A2E8&currStreakLabel=F4A7C3&sideLabels=F5F5F5&currStreakNum=F5F5F5&sideNums=F5F5F5&dates=AAAAAA" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🌸 Thanks for visiting my profile!
+
+*Keep learning, keep growing, keep coding.* 💗
+
+</div>
