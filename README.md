@@ -1,90 +1,175 @@
-# 🎀 Hi, I'm Sevinj Musaeva!
 
 <div align="center">
 
-### ✨ Backend Developer | C# & .NET
+<img src="./images/developer-girl.png" width="100%" alt="Sevinj - Genius .NET Developer" />
 
-*Building clean, scalable and meaningful applications.*
+# ✨ Hi, I'm Sevinj Musaeva
 
-[![Profile Views](https://komarev.com/ghpvc/?username=sevinjily&label=Profile%20Views&color=F4A7C3&style=flat)](https://github.com/sevinjily)
+### ♡ .NET Backend Developer | C# Enthusiast
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-F4A7C3?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sevinc-musaeva-49b1a2253)
-[![Email](https://img.shields.io/badge/Email-C8A2E8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sevinjcs@gmail.com)
+*Turning ideas into clean, scalable and meaningful software.*
+
+[![Profile Views](https://komarev.com/ghpvc/?username=sevinjily&label=Profile%20Views&color=E9A7C7&style=flat)](https://github.com/sevinjily)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-C8A2E8?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sevinc-musaeva-49b1a2253)
+[![Email](https://img.shields.io/badge/Email-Contact-F4A7C3?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sevinjcs@gmail.com)
 
 </div>
 
 ---
 
-<img align="right" width="300" src="https://user-images.githubusercontent.com/113302094/211284885-f4291eef-88a6-48cb-a06e-28c3481a75b0.gif" />
+## 🌷 About Me
 
-### 🌷 About Me
+<img align="right" width="280" src="./images/developer-girl.png" alt="Developer girl illustration" />
 
 - 💻 I'm a **.NET Backend Developer**.
-- 🌱 Constantly improving my backend development skills.
-- ⚙️ Interested in Clean Architecture and scalable systems.
-- 🧩 I enjoy solving problems and learning new technologies.
-- 💌 Reach me at: **sevinjcs@gmail.com**
+- 🧠 Passionate about backend architecture and problem-solving.
+- 🏗️ Working with Clean Architecture, CQRS and REST APIs.
+- 🌱 Always learning and improving my engineering skills.
+- ✨ I believe great software starts with curiosity.
+- 💌 **Email:** sevinjcs@gmail.com
 
 <br clear="right"/>
 
 ---
 
-### 💗 Tech Stack
+## 🎀 Tech Stack & Tools
 
-**Backend & Database**
+### ⚙️ Backend Development
 
-![C#](https://img.shields.io/badge/C%23-F4A7C3?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-C8A2E8?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-F4A7C3?style=flat-square&logo=dotnet&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/EF_Core-C8A2E8?style=flat-square&logo=nuget&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-F4A7C3?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-C8A2E8?style=flat-square&logo=redis&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white"/>
+<img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/Entity_Framework-8A2BE2?style=for-the-badge&logo=nuget&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_API-E9A7C7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LINQ-C8A2E8?style=for-the-badge"/>
+</p>
 
-**Architecture & Tools**
+### 🗄️ Database & Caching
 
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-F4A7C3?style=flat-square)
-![CQRS](https://img.shields.io/badge/CQRS-C8A2E8?style=flat-square)
-![MediatR](https://img.shields.io/badge/MediatR-F4A7C3?style=flat-square)
-![Git](https://img.shields.io/badge/Git-C8A2E8?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-F4A7C3?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-C8A2E8?style=flat-square&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-F4A7C3?style=flat-square&logo=swagger&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+</p>
 
-**Frontend**
+### 🏛️ Architecture & Design Patterns
 
-![HTML5](https://img.shields.io/badge/HTML5-F4A7C3?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-C8A2E8?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F4A7C3?style=flat-square&logo=javascript&logoColor=white)
-![React](https://img.shields.io/badge/React-C8A2E8?style=flat-square&logo=react&logoColor=white)
+<p>
+<img src="https://img.shields.io/badge/Clean_Architecture-C8A2E8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Onion_Architecture-E9A7C7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CQRS-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MediatR-C8A2E8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Repository_Pattern-E9A7C7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Unit_of_Work-C8A2E8?style=for-the-badge"/>
+</p>
+
+### 🛠️ Development Tools
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white"/>
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/>
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Serilog-C8A2E8?style=for-the-badge"/>
+</p>
+
+### 🎨 Frontend
+
+<p>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+</p>
 
 ---
 
-### 📊 GitHub Statistics
+## 💻 Featured Projects
+
+<table>
+<tr>
+<td width="50%">
+
+### 🌸 KAREVO
+
+**Recruitment & Career Platform**
+
+An ongoing project focused on connecting candidates and employers.
+
+- Candidate profiles and CVs
+- Job vacancies and applications
+- Recruitment stages and interviews
+- Employer and admin dashboards
+
+`ASP.NET Core MVC` `EF Core` `SQL Server`
+
+</td>
+<td width="50%">
+
+### 🧁 KamaCake E-Commerce API
+
+**E-commerce Backend Project**
+
+A backend application built with layered architecture and modern .NET technologies.
+
+- Onion Architecture
+- CQRS & MediatR
+- ASP.NET Core Web API
+- JWT Authentication
+- Redis
+- Repository & Unit of Work
+
+[View Repository](https://github.com/sevinjily/KamaCake-ECommerce-API)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🌙 My Coding Garden
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sevinjily&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F4A7C3&icon_color=C8A2E8&text_color=F5F5F5&ring_color=F4A7C3" />
+*Every contribution is a little step towards something greater.*
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sevinjily&layout=compact&hide_border=true&bg_color=0D1117&title_color=F4A7C3&text_color=F5F5F5" />
-
-<br/>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=sevinjily&hide_border=true&background=0D1117&ring=F4A7C3&fire=C8A2E8&currStreakLabel=F4A7C3&sideLabels=F5F5F5&currStreakNum=F5F5F5&sideNums=F5F5F5&dates=AAAAAA" />
+<img src="https://raw.githubusercontent.com/sevinjily/sevinjily/output/github-snake-dark.svg" alt="Contribution Snake Animation" width="100%"/>
 
 </div>
 
 ---
 
+## ✨ My GitHub Activity
+
 <div align="center">
 
-### 🌸 Thanks for visiting my profile!
-
-*Keep learning, keep growing, keep coding.* 💗
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sevinjily&bg_color=0D1117&color=F4A7C3&line=C8A2E8&point=F4A7C3&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
 
 </div>
 
-## 🐍 My Contribution Garden
+---
+
+## 🧠 Currently Exploring
+
+- Advanced C# and .NET concepts
+- SQL Server and query optimization
+- Entity Framework Core performance
+- Multithreading and asynchronous programming
+- Clean Architecture and scalable backend systems
+
+---
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/sevinjily/sevinjily/output/github-snake-dark.svg" alt="GitHub Contribution Snake" />
+
+### 🌸 A Little Reminder
+
+*“Great things are built one line of code at a time.”*
+
+**Dream it. Design it. Code it. ♡**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E9A7C7,50:C8A2E8,100:0D1117&height=100&section=footer" width="100%"/>
+
 </div>
