@@ -82,3 +82,9 @@
 *Keep learning, keep growing, keep coding.* 💗
 
 </div>
+
+## 🐍 My Contribution Garden
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/sevinjily/sevinjily/output/github-snake-dark.svg" alt="GitHub Contribution Snake" />
+</div>
